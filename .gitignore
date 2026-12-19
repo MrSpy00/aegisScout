@@ -55,3 +55,6 @@ logs/
 .coverage
 htmlcov/
 assets/_full_app.html
+
+# Added by repository hygiene pass
+*.pyc
