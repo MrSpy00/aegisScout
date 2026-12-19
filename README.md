@@ -12,8 +12,8 @@
 ---
 
 ### 🌐 Dil Seçimi / Language Selection
-- <img src="assets/flag_tr.svg" width="22" height="15" alt="TR" valign="middle"> **[Bölüm 1: Türkçe Kullanım ve Teknik Dokümantasyon](#-bölüm-1-türkçe-kullanim-ve-teknik-dokümantasyon)**
-- <img src="assets/flag_gb.svg" width="22" height="15" alt="GB" valign="middle"> **[Section 2: English User Guide & Technical Documentation](#-section-2-english-user-guide--technical-documentation)**
+- <img src="assets/flag_tr.svg" width="22" height="15" alt="TR" valign="middle"> **[Bölüm 1: Türkçe Kullanım ve Teknik Dokümantasyon](#bolum-1-turkce)**
+- <img src="assets/flag_gb.svg" width="22" height="15" alt="GB" valign="middle"> **[Section 2: English User Guide & Technical Documentation](#section-2-english)**
 
 ---
 
@@ -36,6 +36,7 @@ Uygulama masaüstü arayüzüne ait canlı panel görüntüleri (Tüm veriler te
 ---
 ---
 
+<a id="bolum-1-turkce"></a>
 # <img src="assets/flag_tr.svg" width="32" height="22" alt="TR" valign="middle"> BÖLÜM 1: TÜRKÇE KULLANIM VE TEKNİK DOKÜMANTASYON
 
 ## 📌 Proje Hakkında
@@ -283,6 +284,7 @@ aegisScout export --output data/exports/leads.csv
 ---
 ---
 
+<a id="section-2-english"></a>
 # <img src="assets/flag_gb.svg" width="32" height="22" alt="GB" valign="middle"> SECTION 2: ENGLISH USER GUIDE & TECHNICAL DOCUMENTATION
 
 ## 📌 About the Project
